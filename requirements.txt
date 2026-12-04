@@ -1,0 +1,2 @@
+# Optional: better stemming with NLTK. The app also runs with zero installs.
+nltk>=3.8

@@ -1,68 +1,93 @@
-# CodeAlpha_Mochi-Chatbot
-# 🐱 Mochi: FAQ Chatbot
+# Mochi AI Chatbot
 
-Mochi is a lightweight FAQ chatbot that finds the best-matching answer to a
-user's question using classic NLP. It runs with **zero dependencies** (just
-Python 3.8+), ships with a polished chat UI, and has an anime-style cat mascot
-that reacts to the conversation.
-
-The demo is a fictional smart cat-feeder store ("Whisker Labs"), but you can
-swap in your own product by editing one JSON file.
+Mochi is a cute cat-themed assistant with a small Python FAQ matcher and an
+optional general-purpose language model. FAQ answers come from `data/faqs.json`.
+General questions are sent to a local Ollama model by default, so this project
+does not include or upload model weights.
 
 ## Features
 
-- **NLP pipeline**: lowercasing, contraction expansion, tokenization, typo
-  correction, synonym normalisation, stop-word removal and stemming
-  (uses NLTK's Porter stemmer if installed, built-in fallback otherwise)
-- **Matching**: TF-IDF vectors (word uni/bigrams + character n-grams) with
-  cosine similarity
-- **Safe answers**: confident match → answer; unsure → "Did you mean…?"
-  suggestions; off-topic → polite decline instead of a made-up answer
-- **Chat UI**: HTML/CSS/JavaScript, responsive, typing indicator, topic
-  browser, "Helpful / Not helpful" feedback logged to `data/feedback.jsonl`
-- **Animated mascot**: SVG anime-style cat that blinks, thinks and looks
-  confused (respects `prefers-reduced-motion`)
-- **Evaluation script** with a regression set and a held-out set
+- Search the demo help center using TF-IDF and cosine similarity.
+- Answer general questions through Ollama, or an OpenAI-compatible API.
+- Responsive chat interface with an animated anime cat mascot.
+- FAQ evaluation scripts and helpful/not-helpful feedback.
 
-## Quick start
+## Run locally
 
-    git clone <your-repo-url>
-    cd whisker-faq-bot
-    python run.py          # open http://127.0.0.1:8000
+Requires Python 3.8+.
 
-Optional: `pip install nltk` for a better stemmer.
+1. Install [Ollama](https://ollama.com/) and start its local service.
+2. Download the default model once:
 
-## Use it for your own product
+   ```powershell
+   ollama pull smollm2:360m
+   ```
 
-1. Edit `data/faqs.json` (`id`, `category`, `question`, `variants`, `answer`).
-2. Add 4+ alternate phrasings per question.
-3. Add real user questions to `tests/test_cases.json`.
-4. Run `python scripts/evaluate.py` (add `--holdout` for the unseen set).
+3. Start Mochi from the project directory:
+
+   ```powershell
+   python run.py
+   ```
+
+4. Open <http://127.0.0.1:8000>.
+
+The FAQ matcher works without Ollama. General questions need a running model
+service and may take longer on slower hardware. Set `MOCHI_MODEL` to use another
+model already installed in Ollama, for example:
+
+```powershell
+$env:MOCHI_MODEL = "qwen2.5:3b"
+python run.py
+```
+
+### OpenAI-compatible API
+
+To use an API instead of local Ollama, set the provider, model, and API key
+before starting the app:
+
+```powershell
+$env:MOCHI_MODEL_PROVIDER = "openai"
+$env:MOCHI_MODEL = "gpt-4o-mini"
+$env:MOCHI_OPENAI_API_KEY = "your-api-key"
+python run.py
+```
+
+For a compatible provider, set `MOCHI_OPENAI_BASE_URL` to its `/v1` API base.
+Keep API keys private and never commit them.
+
+## Run tests
+
+```powershell
+python scripts/evaluate.py
+python scripts/evaluate.py --holdout
+```
+
+## Customize the FAQ
+
+Edit `data/faqs.json`. Each item has an `id`, `category`, `question`,
+`variants`, and `answer`. Add real user questions to
+`tests/test_cases.json`, then run the evaluation script.
+
+Feedback is appended to `data/feedback.jsonl` locally and is intentionally
+ignored by Git.
 
 ## Project structure
 
-    backend/    nlp.py (preprocessing), engine.py (TF-IDF + cosine), server.py (HTTP API)
-    frontend/   index.html, style.css, app.js, cat.js (mascot)
-    data/       faqs.json
-    tests/      test_cases.json, holdout.json
-    scripts/    evaluate.py
+```text
+backend/   NLP preprocessing, FAQ matching, and HTTP server
+frontend/  HTML, CSS, JavaScript, and cat mascot
+data/      FAQ data
+tests/     Regression and holdout questions
+scripts/   FAQ evaluation
+run.py     Application entry point
+```
 
-## Tech stack
+## Limitations
 
-Python · JavaScript · HTML · CSS · JSON
+The FAQ matcher only knows the content of `data/faqs.json`. General answers
+depend on the configured language model and may be incorrect; verify important
+information. The local Ollama model must be downloaded separately.
 
-## Accuracy and limitations
-
-On the bundled demo data: ~99% on the regression set and ~83% exact
-(100% in the top 3 suggestions) on a held-out set, with 100% of off-topic
-questions declined. Note that the held-out set was partly used for tuning,
-so treat it as indicative, not a guarantee.
-
-No FAQ bot is error-free. Mochi only knows what is in `faqs.json` and
-accuracy depends on the quality and coverage of your FAQ data.
-
-## Roadmap ideas
-
-- Sentence embeddings (e.g. spaCy / sentence-transformers) for deeper matching
-- Multi-turn context and multilingual support
-- Admin page to review feedback and edit FAQs
+This project is not directly deployable on GitHub Pages because Pages does not
+run Python or Ollama. A public deployment needs a Python-capable host and a
+separately configured model/API.
