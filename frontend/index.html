@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mochi AI · Your adorable genius companion</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%B1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="brand">Mochi <span><b class="online-dot"></b> AI Companion</span></div>
+    <div class="hero">
+      <div class="disc"><div id="heroCat" class="hero-cat"></div></div>
+      <p class="hero-say" id="heroSay" aria-live="polite">Mew! Ask me anything.</p>
+    </div>
+    <nav class="topics" aria-label="Browse topics" id="topics"></nav>
+    <p class="side-foot">Knows Whisker Labs plus general knowledge, math, science and history.</p>
+  </aside>
+
+  <main class="chat">
+    <header class="top">
+      <button class="menu" id="menuBtn" aria-label="Browse topics" aria-expanded="false">Topics</button>
+      <div class="top-id">
+        <div class="mini" id="topCat"></div>
+        <div><strong>Mochi AI</strong><small id="status">Online · ready for anything</small></div>
+      </div>
+      <button class="ghost" id="clearBtn">New chat</button>
+    </header>
+
+    <section class="log" id="log" aria-live="polite" aria-label="Conversation"></section>
+
+    <div class="dock">
+      <div class="chips" id="starters"></div>
+      <div class="composer">
+        <textarea id="input" rows="1" maxlength="300" placeholder="Ask about maths, science, history or Mochi products…" aria-label="Your question"></textarea>
+        <button id="send" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+      <p class="hint">Ask me anything — I can help with Whisker products and the wider world.</p>
+    </div>
+  </main>
+</div>
+<script src="/cat.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
