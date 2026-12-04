@@ -1,0 +1,621 @@
+[
+{
+"id": "what_is_feeder",
+"category": "Product",
+"question": "What is the Mochi Smart Feeder?",
+"variants": [
+"Tell me about the Mochi feeder",
+"What does the smart feeder do?",
+"What is Mochi?",
+"Explain your main product",
+"What do you sell?"
+],
+"answer": "The **Mochi Smart Feeder** is a Wi-Fi automatic cat feeder. You schedule meals and portions from the Whisker app, and Mochi serves fresh dry food on time, even when you are away.\n- 4 L food tank\n- Up to 8 scheduled meals a day\n- Works with iOS and Android"
+},
+{
+"id": "price",
+"category": "Product",
+"question": "How much does the Mochi Smart Feeder cost?",
+"variants": [
+"What is the price?",
+"How much is it?",
+"What does the feeder cost?",
+"Is it expensive?",
+"Price of the Mochi feeder",
+"How much do I need to pay for the feeder?",
+"How much money do I need to spend on a Mochi?",
+"What does it cost to buy the feeder?",
+"Feeder price in dollars",
+"How much for the Mochi device?",
+"How much does it cost?",
+"What is the cost of the smart feeder?",
+"What does it cost?",
+"Cost of the device"
+],
+"answer": "The **Mochi Smart Feeder** is **$89**, the **Mochi Feeder Cam** (with a 1080p camera) is **$119**, and the **Mochi Fountain** is **$49**. Prices are in USD and include no hidden fees or subscriptions."
+},
+{
+"id": "models",
+"category": "Product",
+"question": "What is the difference between the Feeder and the Feeder Cam?",
+"variants": [
+"Which model should I buy?",
+"Feeder vs Feeder Cam",
+"Do you have a version with a camera?",
+"What products do you offer?",
+"Which one is better, standard or cam?",
+"Should I get the camera version or the normal one?",
+"Is the Cam worth the extra money?",
+"Which Mochi is right for me?",
+"Compare the feeder models"
+],
+"answer": "Both have the same 4 L tank, scheduling and app. The **Feeder Cam ($119)** adds a 1080p camera with night vision, two-way audio and motion alerts so you can watch your cat eat. Pick the standard **Feeder ($89)** if you only need reliable meals."
+},
+{
+"id": "capacity",
+"category": "Product",
+"question": "How much food does the feeder hold?",
+"variants": [
+"What is the tank capacity?",
+"How many days of food can it store?",
+"How big is the hopper?",
+"How many cups of kibble fit inside?",
+"Food storage size",
+"How long does a full tank of food last?",
+"How many cups can the tank take?",
+"How much kibble can I fill it with?",
+"How often do I need to refill the feeder?"
+],
+"answer": "The tank holds **4 litres** (about 16 cups) of dry kibble, which is roughly 10 to 14 days for one average adult cat. The app warns you when food is running low."
+},
+{
+"id": "food_types",
+"category": "Product",
+"question": "What kind of food can I use in the feeder?",
+"variants": [
+"Does it work with wet food?",
+"Can I use any kibble size?",
+"Is treats compatible?",
+"Which cat food is supported?",
+"Can I put canned food in it?",
+"What size of kibble works?",
+"Which kibble sizes are supported?",
+"Can it dispense wet or canned food?",
+"What food is not allowed in the tank?"
+],
+"answer": "Mochi works with **dry kibble and dry treats between 3 mm and 15 mm**. Wet, canned, raw, semi-moist or freeze-dried food is not supported, because it can spoil or clog the dispenser."
+},
+{
+"id": "portion",
+"category": "Setup & App",
+"question": "How do I set portion sizes?",
+"variants": [
+"Can I control how much my cat eats?",
+"How do I change the meal amount?",
+"What is the minimum portion?",
+"Adjust serving size",
+"How many grams per meal can I set?",
+"What is the smallest amount of food it can serve?",
+"What is the biggest meal size I can give?",
+"How do I make the portions smaller?",
+"Can I change how much food is given?"
+],
+"answer": "Open the app, tap a meal, and drag the portion slider. Portions go from **5 g to 100 g** in 5 g steps. Ask your vet for the right daily amount for your cat's weight and age."
+},
+{
+"id": "schedule",
+"category": "Setup & App",
+"question": "How do I schedule meals?",
+"variants": [
+"Can I set feeding times?",
+"How many meals per day can I program?",
+"Set up an automatic feeding schedule",
+"Can I feed my cat when I am not at home?",
+"Can I dispense food manually?",
+"Can I feed my cat remotely from my phone?",
+"Can I send food from the app when I am out?",
+"How many times a day can it feed?",
+"Set feeding times and days for my cat"
+],
+"answer": "In the Whisker app go to **Meals > Add meal**, choose a time, days and portion. You can schedule **up to 8 meals a day**. Tap **Feed now** for a one-off manual portion from anywhere."
+},
+{
+"id": "setup",
+"category": "Setup & App",
+"question": "How do I set up my Mochi feeder?",
+"variants": [
+"Setup instructions",
+"How do I get started?",
+"How do I install the device?",
+"First time using the feeder",
+"How do I pair it with my phone?",
+"Steps to connect the feeder to my phone for the first time",
+"How do I add a new device to the app?",
+"Getting started guide",
+"How do I install and set up the feeder?"
+],
+"answer": "1. Plug in the feeder and add the food.\n2. Install the **Whisker** app and create an account.\n3. Tap **Add device** and hold the feeder button for 3 seconds until the light blinks.\n4. Pick your home Wi-Fi and follow the steps.\nSetup takes about 5 minutes."
+},
+{
+"id": "wifi",
+"category": "Setup & App",
+"question": "What Wi-Fi does the feeder need?",
+"variants": [
+"Does it work with 5GHz Wi-Fi?",
+"Which network is supported?",
+"Do I need internet for it to work?",
+"Does the feeder need Wi-Fi to feed my cat?",
+"Wi-Fi requirements"
+],
+"answer": "Mochi connects to **2.4 GHz Wi-Fi** (not 5 GHz). Schedules are stored on the device, so meals still run on time if your internet goes down. You need Wi-Fi only to change settings or feed remotely."
+},
+{
+"id": "app",
+"category": "Setup & App",
+"question": "Which phones and devices support the Whisker app?",
+"variants": [
+"Is there an iPhone app?",
+"Is there an Android app?",
+"Where can I download the app?",
+"Does it work on a tablet or computer?",
+"App compatibility"
+],
+"answer": "The **Whisker app** is free for **iOS 15+** and **Android 9+**. Search for \"Whisker Labs\" in the App Store or Google Play. A web dashboard is also available at whiskerlabs.example."
+},
+{
+"id": "voice",
+"category": "Setup & App",
+"question": "Does Mochi work with Alexa or Google Assistant?",
+"variants": [
+"Can I use voice commands?",
+"Is Siri supported?",
+"Smart home integrations",
+"Does it work with Apple Home?",
+"Alexa skill for the feeder",
+"Can I control it with Alexa?",
+"Can I tell Google to feed my cat?",
+"Does it work with smart speakers?",
+"Is there voice control?"
+],
+"answer": "Yes. Mochi works with **Amazon Alexa** and **Google Assistant**, so you can say \"Alexa, ask Whisker to feed Luna\". **Apple Home** is not supported yet."
+},
+{
+"id": "offline",
+"category": "Troubleshooting",
+"question": "My feeder is offline or will not connect to Wi-Fi. What should I do?",
+"variants": [
+"The feeder keeps disconnecting",
+"Device not connecting to the app",
+"Why is my Mochi offline?",
+"Cannot pair my feeder",
+"Wi-Fi connection failed during setup",
+"The feeder shows as offline in the app",
+"My device is showing offline"
+],
+"answer": "Try these in order:\n1. Make sure your router is on **2.4 GHz** and within range.\n2. Check the Wi-Fi password and turn off any VPN on your phone.\n3. Unplug the feeder for 10 seconds, then plug it back in.\n4. Reset the feeder (hold the button for 10 seconds) and set it up again.\nStill stuck? Contact support and we will help."
+},
+{
+"id": "jam",
+"category": "Troubleshooting",
+"question": "The food is stuck or the feeder is jammed. How do I fix it?",
+"variants": [
+"Kibble is clogged",
+"Feeder is not dispensing food",
+"Why is no food coming out?",
+"Dispenser blocked",
+"The motor is making noise but nothing drops",
+"Nothing comes out of the feeder at meal time"
+],
+"answer": "1. Unplug the feeder and remove the tank lid.\n2. Clear any stuck or oversized kibble and check the opening.\n3. Make sure the food is dry, not oily or sticky, and between 3 and 15 mm.\n4. Reassemble and run **Feed now** to test.\nIf it keeps jamming, contact support for a free replacement part."
+},
+{
+"id": "noise",
+"category": "Product",
+"question": "Is the feeder loud?",
+"variants": [
+"How noisy is it?",
+"Will the sound scare my cat?",
+"Does it make a lot of noise when dispensing?",
+"Is the fountain quiet?",
+"Decibel level"
+],
+"answer": "The feeder is about **40 dB** while dispensing, similar to a quiet library, and lasts a few seconds. The **Mochi Fountain** runs below **25 dB**, so you will hardly hear it."
+},
+{
+"id": "power",
+"category": "Troubleshooting",
+"question": "What happens if the power goes out?",
+"variants": [
+"Does it have a battery backup?",
+"Will my cat still get fed during a blackout?",
+"Can it run on batteries?",
+"Power cut protection",
+"Does it work without electricity?",
+"What if there is a blackout while I am away?",
+"Will my cat eat if the electricity is off?",
+"What happens during a power failure?",
+"Does it keep working if unplugged?"
+],
+"answer": "Yes. Mochi has a **battery backup slot for 3 D-cell batteries** (not included). If power fails, it keeps your feeding schedule for up to **2 weeks**."
+},
+{
+"id": "cleaning",
+"category": "Product",
+"question": "How do I clean the feeder?",
+"variants": [
+"Is it dishwasher safe?",
+"Can I wash the bowl?",
+"How often should I clean it?",
+"Cleaning instructions",
+"Can I rinse the tank with water?"
+],
+"answer": "The **bowl, tank lid and food tank are dishwasher safe (top rack)**. Wash them weekly with mild soap and dry fully. Wipe the base with a damp cloth. Never submerge the base or the power cable."
+},
+{
+"id": "multi_cat",
+"category": "Product",
+"question": "Can I use it with more than one cat?",
+"variants": [
+"I have two cats, will it work?",
+"Does it recognize each pet?",
+"Multi-pet households",
+"Can it feed different cats different food?",
+"Will one cat steal the other's food?",
+"I have 2 cats, can it handle both?",
+"How do I feed two cats with one feeder?",
+"How can I stop one cat eating the other cat's food?",
+"Can I use it with multiple cats?"
+],
+"answer": "Mochi serves one bowl, so it fits best with one cat. For two cats you can add the **Mochi Tag** collar tag ($15), which opens the bowl only for the tagged cat. For different diets, we suggest one feeder per cat."
+},
+{
+"id": "kitten",
+"category": "Product",
+"question": "Is the feeder safe for kittens?",
+"variants": [
+"Can I use it for a puppy or dog?",
+"Is it suitable for senior cats?",
+"What age of cat can use it?",
+"Is it okay for small cats?",
+"Does it work for dogs?",
+"Is it ok for my 3 month old kitten?",
+"Can young kittens use it?",
+"Is it safe for my cat's age?",
+"Is it safe for small pets?"
+],
+"answer": "Yes, it is safe for kittens (8 weeks and older), adults and seniors. Use small portions and ask your vet about the right amounts. The feeder is designed for **cats and small dogs under 10 kg**, not large dogs."
+},
+{
+"id": "camera",
+"category": "Product",
+"question": "Does the Feeder Cam record video?",
+"variants": [
+"Is there night vision?",
+"Can I talk to my cat through the camera?",
+"How long is the video stored?",
+"Does the camera have cloud storage?",
+"Camera resolution and features",
+"Can I see my cat on video?",
+"Can I watch my cat eating on my phone?",
+"Does the feeder have a camera?",
+"Is there a live video stream?"
+],
+"answer": "The **Feeder Cam** streams **1080p video with night vision**, two-way audio and motion alerts. Clips are saved on the optional microSD card (up to 128 GB) for free. **Cam Cloud** ($3/month) adds 30 days of cloud history. The core features have no subscription."
+},
+{
+"id": "privacy",
+"category": "Account & Support",
+"question": "Is my data private and secure?",
+"variants": [
+"Do you sell my data?",
+"Is the camera encrypted?",
+"Who can see my video?",
+"Privacy policy",
+"How do you protect my information?",
+"Do you share my personal data?",
+"Can anyone else see my camera feed?",
+"How safe is my information?",
+"Do you share video with third parties?"
+],
+"answer": "Your data is encrypted in transit and at rest. Video is end-to-end encrypted and only you and people you invite can view it. We **never sell** personal data. Details are in our Privacy Policy at whiskerlabs.example/privacy."
+},
+{
+"id": "firmware",
+"category": "Setup & App",
+"question": "How do I update the firmware?",
+"variants": [
+"Is there a software update?",
+"Do updates install automatically?",
+"Update my feeder",
+"How to get the latest version",
+"Firmware version"
+],
+"answer": "Mochi updates itself overnight when it is connected to Wi-Fi. To check manually, open the app and go to **Device > Settings > Firmware > Check for updates**."
+},
+{
+"id": "reset",
+"category": "Troubleshooting",
+"question": "How do I factory reset the feeder?",
+"variants": [
+"Reset my device",
+"How to restore factory settings",
+"Erase all settings from the feeder",
+"Reset button",
+"Start over with a clean feeder"
+],
+"answer": "Hold the **button on the base for 10 seconds** until the light flashes red then blue. This erases Wi-Fi details and schedules. Remove the device from your app and set it up again."
+},
+{
+"id": "shipping_time",
+"category": "Orders & Shipping",
+"question": "How long does shipping take?",
+"variants": [
+"When will my order arrive?",
+"What is the delivery time?",
+"How fast is delivery?",
+"Shipping speed",
+"How many days until I receive my feeder?",
+"How many business days does delivery take?",
+"Estimated arrival of my order"
+],
+"answer": "- **Standard:** 3 to 5 business days\n- **Express:** 1 to 2 business days\nOrders placed before 2 PM ET on weekdays ship the same day."
+},
+{
+"id": "shipping_cost",
+"category": "Orders & Shipping",
+"question": "How much is shipping?",
+"variants": [
+"Do you offer free shipping?",
+"Delivery charges",
+"What is the shipping fee?",
+"Is there a minimum order for free delivery?",
+"Express shipping cost",
+"Is shipping free?",
+"How much do you charge for delivery?",
+"Do I pay for postage?",
+"What are the shipping rates?"
+],
+"answer": "**Standard shipping is free on orders over $50**, otherwise $5.99. **Express shipping is $12.99**."
+},
+{
+"id": "international",
+"category": "Orders & Shipping",
+"question": "Do you ship internationally?",
+"variants": [
+"Can you deliver to India?",
+"Do you ship to Canada, UK or Europe?",
+"Which countries do you ship to?",
+"Overseas delivery",
+"Do you deliver to Australia?"
+],
+"answer": "We ship to the **US, Canada, UK, EU countries, Australia and Japan**. International delivery takes 7 to 14 business days. Import duties and taxes may apply depending on your country."
+},
+{
+"id": "track",
+"category": "Orders & Shipping",
+"question": "How can I track my order?",
+"variants": [
+"Where is my package?",
+"Order status",
+"I want to know where my order is",
+"Tracking number",
+"Has my order shipped yet?",
+"Has my order been dispatched?",
+"I need my tracking link",
+"Check the delivery status of my order",
+"Where is my order right now?",
+"Has my package been dispatched yet?"
+],
+"answer": "Once your order ships we email you a **tracking link**. You can also find it under **Account > Orders**. If you have not received an email within 2 business days, check your spam folder or contact support."
+},
+{
+"id": "cancel",
+"category": "Orders & Shipping",
+"question": "Can I cancel my order?",
+"variants": [
+"How do I cancel my purchase?",
+"I ordered by mistake",
+"Stop my order",
+"Cancel before it ships",
+"Can I undo my order?"
+],
+"answer": "You can cancel for free within **12 hours** of ordering or any time before it ships, under **Account > Orders > Cancel**. After it has shipped, you can refuse delivery or return it within 30 days."
+},
+{
+"id": "change_address",
+"category": "Orders & Shipping",
+"question": "Can I change my shipping address?",
+"variants": [
+"I entered the wrong address",
+"Update delivery address",
+"Send my order to a different address",
+"Edit my shipping details",
+"Wrong address on my order"
+],
+"answer": "You can change the address before the order ships. Contact support right away at support@whiskerlabs.example with your order number and new address. After shipping, we cannot redirect the package."
+},
+{
+"id": "damaged",
+"category": "Orders & Shipping",
+"question": "My order arrived damaged or defective. What now?",
+"variants": [
+"Item is broken",
+"I received a faulty product",
+"The box was crushed and the feeder is cracked",
+"Missing parts in my package",
+"Wrong item was delivered"
+],
+"answer": "We are sorry about that! Email **support@whiskerlabs.example** within 30 days with your order number and a photo of the damage. We will send a free replacement or a full refund, your choice."
+},
+{
+"id": "return_policy",
+"category": "Returns & Warranty",
+"question": "What is your return policy?",
+"variants": [
+"Can I return the feeder?",
+"How do I send the product back?",
+"Do you have a trial period?",
+"Can I exchange my item?",
+"Return window"
+],
+"answer": "You have **30 days** from delivery to return your product, even if used, for a full refund. Start a return at **whiskerlabs.example/returns** and we will email a free prepaid label (US orders). Items should be in the original packaging with accessories."
+},
+{
+"id": "refund_time",
+"category": "Returns & Warranty",
+"question": "How long does a refund take?",
+"variants": [
+"When will I get my money back?",
+"Refund processing time",
+"I returned my item, where is my refund?",
+"How many days for the refund to arrive?",
+"Reimbursement status",
+"How long until my money is refunded?"
+],
+"answer": "Refunds are issued within **2 business days** of us receiving your return, and appear on your original payment method in **5 to 7 business days**."
+},
+{
+"id": "warranty",
+"category": "Returns & Warranty",
+"question": "What does the warranty cover?",
+"variants": [
+"How long is the warranty?",
+"Is there a guarantee on the feeder?",
+"Does the warranty cover motor failure?",
+"Product warranty period",
+"What if it breaks after a year?"
+],
+"answer": "Every Mochi product has a **2-year limited warranty** covering manufacturing defects such as motor, electronics and battery faults. It does not cover accidental damage, water damage to the base or normal wear. Contact support with your order number to claim."
+},
+{
+"id": "payment",
+"category": "Payments",
+"question": "What payment methods do you accept?",
+"variants": [
+"Can I pay with PayPal?",
+"Do you accept credit cards?",
+"Is Apple Pay available?",
+"How can I pay for my order?",
+"Do you offer installments or buy now pay later?",
+"Which cards do you take?",
+"Which credit and debit cards are accepted?",
+"What payment options are available at checkout?",
+"Can I pay with Google Pay?"
+],
+"answer": "We accept **Visa, Mastercard, American Express, PayPal, Apple Pay and Google Pay**. Buy now, pay later is available with **Klarna** on orders over $80."
+},
+{
+"id": "discount",
+"category": "Payments",
+"question": "Do you have any discount codes or coupons?",
+"variants": [
+"Is there a promo code?",
+"How can I get a discount?",
+"Are there any sales?",
+"Coupon for first order",
+"Student or military discount",
+"Is there a discount voucher or coupon code?"
+],
+"answer": "Subscribe to our newsletter and get **10% off** your first order with code **WELCOME10**. We also run seasonal sales. Discount codes cannot be combined with each other."
+},
+{
+"id": "gift",
+"category": "Payments",
+"question": "Do you sell gift cards?",
+"variants": [
+"Can I buy a gift for a cat lover?",
+"Is gift wrapping available?",
+"Send a gift to a friend",
+"Do you have a gift receipt?",
+"E-gift card",
+"Do you do gift vouchers?"
+],
+"answer": "Yes! **Digital gift cards** from $25 to $200 are delivered by email instantly. When ordering a product as a gift, choose **Gift receipt** at checkout so the price is hidden."
+},
+{
+"id": "password",
+"category": "Account & Support",
+"question": "I forgot my password. How do I reset it?",
+"variants": [
+"Cannot log in to my account",
+"Reset password",
+"I cannot sign in to the app",
+"Change my account password",
+"Login problems"
+],
+"answer": "On the login screen tap **Forgot password**, enter your email and follow the link we send. The link works for 30 minutes. If the email does not arrive, check spam or contact support."
+},
+{
+"id": "subscription",
+"category": "Account & Support",
+"question": "Is there a monthly subscription fee?",
+"variants": [
+"Do I have to pay to use the app?",
+"Are there any hidden costs?",
+"Is the app free?",
+"Recurring charges",
+"Do I pay monthly for the feeder?"
+],
+"answer": "No. The Whisker app and all feeder features are **free forever**. The only optional subscription is **Cam Cloud** ($3/month) for cloud video history on the Feeder Cam."
+},
+{
+"id": "contact",
+"category": "Account & Support",
+"question": "How can I contact customer support?",
+"variants": [
+"Talk to a human",
+"What is your support email?",
+"What are your support hours?",
+"Phone number for help",
+"I need to speak to an agent",
+"I want to talk to a person",
+"How do I reach customer service?",
+"Live chat with a human",
+"Customer service contact details"
+],
+"answer": "Email **support@whiskerlabs.example** or use live chat in the app. We are available **Monday to Friday, 9 AM to 6 PM ET** and reply to emails within 24 hours."
+},
+{
+"id": "wholesale",
+"category": "Account & Support",
+"question": "Do you offer wholesale or bulk pricing?",
+"variants": [
+"I want to buy in bulk",
+"Business or reseller account",
+"Can pet stores stock your products?",
+"Discount for large orders",
+"Become a retailer",
+"Bulk order discount",
+"I have a pet store, can I stock your feeders?",
+"Do you sell to retailers?",
+"Wholesale prices for businesses"
+],
+"answer": "Yes, we work with pet shops, vets and shelters. Email **partners@whiskerlabs.example** with your business name and expected volume, and our team will reply within 2 business days."
+},
+{
+"id": "fountain",
+"category": "Product",
+"question": "Tell me about the Mochi Fountain.",
+"variants": [
+"How much water does the fountain hold?",
+"Is there a water fountain for cats?",
+"What are the fountain features?",
+"Fountain capacity",
+"Does the pet fountain have a filter?"
+],
+"answer": "The **Mochi Fountain ($49)** holds **2 litres** of water, has a three-stage filter and a quiet pump (under 25 dB), and alerts you in the app when the water is low. The bowl is stainless steel and dishwasher safe."
+},
+{
+"id": "filter",
+"category": "Product",
+"question": "How often should I replace the fountain filter?",
+"variants": [
+"Where can I buy replacement filters?",
+"Filter change schedule",
+"How much are spare filters?",
+"When do I change the filter?",
+"Fountain maintenance"
+],
+"answer": "Replace the filter every **3 to 4 weeks**. A **3-pack of filters is $12** and the app reminds you when it is time. Rinse the fountain and pump every week."
+}
+]
