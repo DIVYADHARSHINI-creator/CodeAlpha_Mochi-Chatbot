@@ -1,0 +1,430 @@
+{
+ "in_scope": [
+  [
+   "what's the cost of your smart feeder",
+   "price"
+  ],
+  [
+   "how much money is the mochi",
+   "price"
+  ],
+  [
+   "price pls",
+   "price"
+  ],
+  [
+   "whats the diffrence between feeder and cam",
+   "models"
+  ],
+  [
+   "should i get the camera one or the normal one",
+   "models"
+  ],
+  [
+   "how many cups can the tank take",
+   "capacity"
+  ],
+  [
+   "how long will a full tank last",
+   "capacity"
+  ],
+  [
+   "can it dispense wet food",
+   "food_types"
+  ],
+  [
+   "what size kibble works",
+   "food_types"
+  ],
+  [
+   "how do i change how much food is given",
+   "portion"
+  ],
+  [
+   "smallest amount of food it can serve",
+   "portion"
+  ],
+  [
+   "how do i program feeding times",
+   "schedule"
+  ],
+  [
+   "can i feed my cat remotely from my phone",
+   "schedule"
+  ],
+  [
+   "how many times a day can it feed",
+   "schedule"
+  ],
+  [
+   "how to install the feeder",
+   "setup"
+  ],
+  [
+   "steps to connect feeder to my phone first time",
+   "setup"
+  ],
+  [
+   "does it support 5 ghz wifi",
+   "wifi"
+  ],
+  [
+   "will it feed my cat if my internet is down",
+   "wifi"
+  ],
+  [
+   "is there an android version of the app",
+   "app"
+  ],
+  [
+   "can i download the app on iphone",
+   "app"
+  ],
+  [
+   "can i control it with alexa",
+   "voice"
+  ],
+  [
+   "does it support google home",
+   "voice"
+  ],
+  [
+   "my feeder wont connect to wifi",
+   "offline"
+  ],
+  [
+   "feeder shows offline in app",
+   "offline"
+  ],
+  [
+   "unable to pair device",
+   "offline"
+  ],
+  [
+   "food is jammed",
+   "jam"
+  ],
+  [
+   "nothing comes out when it should dispense",
+   "jam"
+  ],
+  [
+   "kibble stuck in the dispenser",
+   "jam"
+  ],
+  [
+   "is it noisy",
+   "noise"
+  ],
+  [
+   "how loud is the motor",
+   "noise"
+  ],
+  [
+   "what if there is a power outage",
+   "power"
+  ],
+  [
+   "does it run on battery",
+   "power"
+  ],
+  [
+   "blackout while im away will my cat eat",
+   "power"
+  ],
+  [
+   "can i put the bowl in the dishwasher",
+   "cleaning"
+  ],
+  [
+   "how do i wash it",
+   "cleaning"
+  ],
+  [
+   "i have 2 cats can it handle both",
+   "multi_cat"
+  ],
+  [
+   "how to stop one cat eating the other cats food",
+   "multi_cat"
+  ],
+  [
+   "is it ok for my 3 month old kitten",
+   "kitten"
+  ],
+  [
+   "can my dog use it",
+   "kitten"
+  ],
+  [
+   "does the cam have night vision",
+   "camera"
+  ],
+  [
+   "can i see my cat on video",
+   "camera"
+  ],
+  [
+   "how much is cloud storage for videos",
+   "camera"
+  ],
+  [
+   "do you share my personal data",
+   "privacy"
+  ],
+  [
+   "is the video encrypted",
+   "privacy"
+  ],
+  [
+   "how do i update software on the feeder",
+   "firmware"
+  ],
+  [
+   "are firmware updates automatic",
+   "firmware"
+  ],
+  [
+   "how to hard reset my feeder",
+   "reset"
+  ],
+  [
+   "restore to factory defaults",
+   "reset"
+  ],
+  [
+   "how many days does delivery take",
+   "shipping_time"
+  ],
+  [
+   "when will it arrive",
+   "shipping_time"
+  ],
+  [
+   "how fast do you ship",
+   "shipping_time"
+  ],
+  [
+   "is shipping free",
+   "shipping_cost"
+  ],
+  [
+   "how much do you charge for delivery",
+   "shipping_cost"
+  ],
+  [
+   "can you send it to canada",
+   "international"
+  ],
+  [
+   "do you ship to india",
+   "international"
+  ],
+  [
+   "do you deliver overseas",
+   "international"
+  ],
+  [
+   "where is my order",
+   "track"
+  ],
+  [
+   "i need my tracking link",
+   "track"
+  ],
+  [
+   "has it been dispatched",
+   "track"
+  ],
+  [
+   "i want to cancel my order",
+   "cancel"
+  ],
+  [
+   "placed an order by mistake can i cancel",
+   "cancel"
+  ],
+  [
+   "i typed the wrong shipping address",
+   "change_address"
+  ],
+  [
+   "can i update my delivery address after ordering",
+   "change_address"
+  ],
+  [
+   "my feeder arrived broken",
+   "damaged"
+  ],
+  [
+   "the package came with a missing part",
+   "damaged"
+  ],
+  [
+   "received the wrong product",
+   "damaged"
+  ],
+  [
+   "can i return it",
+   "return_policy"
+  ],
+  [
+   "what is the return window",
+   "return_policy"
+  ],
+  [
+   "how do i send my feeder back",
+   "return_policy"
+  ],
+  [
+   "when do i get my refund",
+   "refund_time"
+  ],
+  [
+   "how long until my money is back",
+   "refund_time"
+  ],
+  [
+   "how long is the warranty",
+   "warranty"
+  ],
+  [
+   "does the guarantee cover a broken motor",
+   "warranty"
+  ],
+  [
+   "can i pay by paypal",
+   "payment"
+  ],
+  [
+   "which cards do you take",
+   "payment"
+  ],
+  [
+   "do you have apple pay",
+   "payment"
+  ],
+  [
+   "is there a promo code",
+   "discount"
+  ],
+  [
+   "any coupon for my first purchase",
+   "discount"
+  ],
+  [
+   "do you have sales",
+   "discount"
+  ],
+  [
+   "can i buy a gift card",
+   "gift"
+  ],
+  [
+   "is this a good present for a cat lover",
+   "gift"
+  ],
+  [
+   "i forgot my password",
+   "password"
+  ],
+  [
+   "cant login to the app",
+   "password"
+  ],
+  [
+   "how do i reset my password",
+   "password"
+  ],
+  [
+   "do i need to pay a monthly fee",
+   "subscription"
+  ],
+  [
+   "is the app free to use",
+   "subscription"
+  ],
+  [
+   "how do i reach customer service",
+   "contact"
+  ],
+  [
+   "what is your support email",
+   "contact"
+  ],
+  [
+   "i want to talk to a person",
+   "contact"
+  ],
+  [
+   "i own a pet store can i stock your feeders",
+   "wholesale"
+  ],
+  [
+   "bulk order discount",
+   "wholesale"
+  ],
+  [
+   "how much water does the fountain hold",
+   "fountain"
+  ],
+  [
+   "tell me about your cat water fountain",
+   "fountain"
+  ],
+  [
+   "how often to change filter",
+   "filter"
+  ],
+  [
+   "where to buy new filters for the fountain",
+   "filter"
+  ],
+  [
+   "whats the price of the fountain",
+   "price"
+  ],
+  [
+   "How do I set up the feeder?",
+   "setup"
+  ],
+  [
+   "HOW MUCH DOES IT COST???",
+   "price"
+  ],
+  [
+   "wher is my pakage",
+   "track"
+  ],
+  [
+   "refnd time",
+   "refund_time"
+  ],
+  [
+   "warrenty length",
+   "warranty"
+  ]
+ ],
+ "out_of_scope": [
+  "what is the weather today",
+  "who won the world cup",
+  "write me a poem about the sea",
+  "how do I cook pasta",
+  "what is the capital of France",
+  "tell me a joke",
+  "what is the meaning of life",
+  "can you help me with my math homework",
+  "best pizza near me",
+  "how to invest in bitcoin",
+  "asdfghjkl",
+  "xyzzy plugh",
+  "who is the president of the united states",
+  "how do I train my dog to sit",
+  "translate hello into spanish",
+  "what time is it",
+  "recommend a movie",
+  "how tall is mount everest",
+  "fix my car engine",
+  "what is quantum computing"
+ ]
+}

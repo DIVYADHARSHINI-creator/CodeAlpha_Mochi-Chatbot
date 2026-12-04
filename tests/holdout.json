@@ -1,0 +1,184 @@
+{
+ "in_scope": [
+  [
+   "Could you tell me what the Mochi is for?",
+   "what_is_feeder"
+  ],
+  [
+   "what's the damage for the Mochi feeder",
+   "price"
+  ],
+  [
+   "is the fountain worth buying with the feeder, what does it do",
+   "fountain"
+  ],
+  [
+   "Which is better for me, plain feeder or the one with a camera?",
+   "models"
+  ],
+  [
+   "how many litres does the food container hold",
+   "capacity"
+  ],
+  [
+   "can I give my cat wet pouches in it",
+   "food_types"
+  ],
+  [
+   "how do I give a smaller meal",
+   "portion"
+  ],
+  [
+   "how can I plan breakfast and dinner automatically",
+   "schedule"
+  ],
+  [
+   "where do I begin after unboxing",
+   "setup"
+  ],
+  [
+   "my router is 5GHz is that ok",
+   "wifi"
+  ],
+  [
+   "do you have an app for android phones",
+   "app"
+  ],
+  [
+   "can I say a command to Alexa to feed my cat",
+   "voice"
+  ],
+  [
+   "the feeder lost connection to wifi",
+   "offline"
+  ],
+  [
+   "the dispenser is blocked with kibble",
+   "jam"
+  ],
+  [
+   "does it make a lot of sound",
+   "noise"
+  ],
+  [
+   "what happens when electricity is cut",
+   "power"
+  ],
+  [
+   "can I put it in the dishwasher",
+   "cleaning"
+  ],
+  [
+   "can two cats share one feeder",
+   "multi_cat"
+  ],
+  [
+   "is it fine for a baby kitten",
+   "kitten"
+  ],
+  [
+   "can I watch live video of my cat",
+   "camera"
+  ],
+  [
+   "are you selling my information",
+   "privacy"
+  ],
+  [
+   "how do I get the latest software version",
+   "firmware"
+  ],
+  [
+   "how can I wipe all settings",
+   "reset"
+  ],
+  [
+   "how many business days for delivery",
+   "shipping_time"
+  ],
+  [
+   "do I have to pay for postage",
+   "shipping_cost"
+  ],
+  [
+   "do you send parcels to Germany",
+   "international"
+  ],
+  [
+   "I need to check where my parcel is",
+   "track"
+  ],
+  [
+   "please cancel my purchase",
+   "cancel"
+  ],
+  [
+   "need to correct my delivery address",
+   "change_address"
+  ],
+  [
+   "my feeder was cracked when it came",
+   "damaged"
+  ],
+  [
+   "I'm not happy with it, can I send it back",
+   "return_policy"
+  ],
+  [
+   "how soon will the refund hit my card",
+   "refund_time"
+  ],
+  [
+   "what is covered under warranty",
+   "warranty"
+  ],
+  [
+   "can I pay using Google Pay",
+   "payment"
+  ],
+  [
+   "do you have a discount for new customers",
+   "discount"
+  ],
+  [
+   "do you do gift vouchers",
+   "gift"
+  ],
+  [
+   "I can't remember my login password",
+   "password"
+  ],
+  [
+   "do I need to subscribe to use all features",
+   "subscription"
+  ],
+  [
+   "how can I email support",
+   "contact"
+  ],
+  [
+   "do you sell to shops in bulk",
+   "wholesale"
+  ],
+  [
+   "how often does the filter need replacing",
+   "filter"
+  ],
+  [
+   "what size is the water fountain",
+   "fountain"
+  ]
+ ],
+ "out_of_scope": [
+  "what's the best laptop for gaming",
+  "who painted the mona lisa",
+  "how do I lose weight fast",
+  "tell me about the moon landing",
+  "what is 25 times 4",
+  "can you recommend a good restaurant",
+  "how to learn python",
+  "are cats better than dogs philosophically",
+  "play some music",
+  "what is your favourite colour"
+ ]
+}
